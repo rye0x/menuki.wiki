@@ -8,10 +8,10 @@ Guides and answers for using Menuki, the menu bar app that shows your Claude Cod
 | --- | --- |
 | Install Menuki, or get past the "can't be opened" warning | [[Installation]] |
 | Add my Claude Code or Codex login | [[Setting up accounts]] |
-| Use a personal and a work account of the same service | [[Setting up accounts#more-than-one-account-of-the-same-service]] |
+| Use a personal and a work account of the same service | [Setting up accounts](Setting-up-accounts#more-than-one-account-of-the-same-service) |
 | Understand what the menu bar, panel and 7-day stats show | [[Using Menuki]] |
-| Choose when I'm notified, and which sound plays | [[Using Menuki#notifications]] |
-| Change the menu bar style, theme or dark mode | [[Using Menuki#make-it-yours]] |
+| Choose when I'm notified, and which sound plays | [Using Menuki](Using-Menuki#notifications) |
+| Change the menu bar style, theme or dark mode | [Using Menuki](Using-Menuki#make-it-yours) |
 | Set up terminal workspaces that pair well with Menuki | [[Recommended setup]] |
 | Fix a message like "Login expired" or "Keychain access was denied" | [[Troubleshooting]] |
 | Know exactly what Menuki reads, saves and sends | [[Privacy]] |
