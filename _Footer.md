@@ -1,0 +1,1 @@
+Menuki is free and open source under the MIT License. Unofficial: not affiliated with or endorsed by Anthropic, OpenAI or any other provider. · [menuki.app](https://menuki.app) · [Report a problem](https://github.com/rye0x/menuki/issues)
