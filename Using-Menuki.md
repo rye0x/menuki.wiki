@@ -1,7 +1,5 @@
 # Using Menuki
 
-<p align="center"><img src="https://raw.githubusercontent.com/rye0x/menuki/main/docs/images/menuki-demo.png" width="640" alt="Menuki in the menu bar: clicking it opens a panel with each account's limits, and hovering an account's 7-day row shows its tokens, models and estimated cost"></p>
-
 ## The menu bar
 
 Each account gets a letter and a color, and shows its session and weekly usage next to the clock, so you can see which account has room without opening anything.
@@ -23,9 +21,3 @@ Menuki can notify you when an account nears a limit (at 50, 75 or 90 percent, yo
 - **Settings → Menu Bar:** eleven menu bar styles, each with a light and dark preview.
 - **Settings → Appearance:** dark, light or system, and six color themes.
 - **Settings → General:** launch at login and the daily update check.
-
-| Accounts | Notifications |
-| --- | --- |
-| <img src="https://raw.githubusercontent.com/rye0x/menuki/main/docs/images/settings-accounts.png" alt="Accounts settings"> | <img src="https://raw.githubusercontent.com/rye0x/menuki/main/docs/images/settings-notifications.png" alt="Notifications settings"> |
-| **Appearance** | **Menu Bar** |
-| <img src="https://raw.githubusercontent.com/rye0x/menuki/main/docs/images/settings-appearance.png" alt="Appearance settings"> | <img src="https://raw.githubusercontent.com/rye0x/menuki/main/docs/images/settings-menubar.png" alt="Menu bar styles"> |
